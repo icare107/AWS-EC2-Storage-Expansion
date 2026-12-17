@@ -1,0 +1,39 @@
+# AWS EC2 Storage Expansion – Commands
+
+1. Update Ubuntu
+
+sudo apt update
+
+2. Check Available Disks
+
+lsblk
+
+3. Create Filesystem on New EBS Volume
+
+sudo mkfs ext4 /dev/<file>
+
+
+4. Create Mount Directory
+
+mkdir e_commerce
+
+
+5. Mount the EBS Volume
+
+sudo mount /dev/<file> e_commerce
+
+6. Verify Storage
+
+lsblk
+
+7. Create Directory and File
+
+sudo touch sample.txt
+
+8. Install Apache Web Server
+
+sudo apt install apache2 -y
+
+
+## 10. Access Web Server
+Open the EC2 Public IPv4 address in your browser.
